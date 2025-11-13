@@ -1,0 +1,190 @@
+@font-face {
+    font-family: 'Archivo' ;
+    src: url(/fonts/fonts/Archivo/Archivo-VariableFont_wdth\,wght.ttf) format('truetype');
+}
+
+
+@font-face {
+    font-family: 'Inter';
+    src: url(/fonts/fonts/Inter/Inter-VariableFont_opsz\,wght.ttf) format('truetype');
+}
+
+@font-face {
+  font-family: 'Papayo';
+  src: url('./papayo-regular/papayo-regular.ttf') format('truetype');
+}
+
+
+
+:root{
+    --primary-color: #ffff;
+    --second-color: #634b41;
+}
+
+*{
+  font-family: 'Papayo', sans-serif;
+  font-weight: 100;
+}
+
+body {
+  margin: 0 auto; 
+  padding: 0;
+  overflow-x: hidden;
+  max-width: 1440px;
+}
+
+.header-site {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--second-color);
+  color: var(--primary-color);
+  padding: 0 2rem; 
+  box-sizing: border-box;
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+}
+
+.header-site img {
+  height: auto;
+  width: 60px; 
+  margin: 0; 
+  border-radius: 1rem;
+}
+
+.menu {
+  display: flex;
+  gap: 2rem; 
+  padding-right: 2rem;
+
+}
+
+.header-site h2{
+    color: #ccb9b9;
+    font-size: 1.7rem;
+}
+
+.menu h2{
+    color: rgb(211, 211, 211);
+    font-size: 0.8rem;
+}
+
+.menu h2:hover{
+  color: #e0afaf;
+  transition: color 0.3s ease;
+
+}
+
+
+
+.pan h1{
+    text-align: center;
+    margin: 5%;
+    color: #a53434;
+
+}
+
+.pan{
+
+    background-color: rgb(236, 236, 236);
+    margin: 0% 20%;
+    border-radius: 8%;
+    margin-top: 1.5rem;
+}
+
+#pan-cook{
+    width: 50%;
+    margin: 0;
+    position: relative;
+    left: 150px;
+
+}
+
+
+
+.ingredient{
+    background-color: var(--second-color);
+}
+
+.list-ingredients{
+    background-color: #856f65;
+    margin: 0rem 2rem;
+    border-radius: 3rem;
+}
+
+.images-ingredients{
+  display: flex;
+  flex-direction: column;
+}
+
+.images-ingredients img{
+  margin: 0 auto;
+  width: 15%;
+}
+
+.images-ingredients img:hover{
+  transition:  0.3s ease;
+  width: 17%;
+  background-color: #9b8175;
+  border-radius: 5rem;
+
+}
+
+.main{
+  display: grid;
+  grid-template-columns: 0.5fr 1fr;
+}
+
+.ingredients{
+  background-color: #856f65;
+}
+
+.images-ingredients h2{
+  color: #ece1e1;
+  text-align: center;
+}
+
+.images-ingredients{
+  background-color: #92796d;
+  margin: 2rem;
+  border-radius: 1rem;
+  box-shadow: 4px 4px 10px rgba(70, 46, 46, 0.25);
+}
+
+.dropzone{
+  background-color: #e2e2e2;
+  margin: 0 auto ;
+  font-family: 'Inter', sans-serif;
+}
+
+#chef{
+  position: absolute;
+  width: 25rem;
+  top: 28.3rem;
+  left: 14rem;
+}
+
+.dragging {
+  opacity: 0.5;
+}
+
+.dropzone.over {
+  outline: 2px dashed #5a3d3d;
+}
+
+.dropzone {
+  text-align: center;
+  width: 70px;
+  height: 60px;
+  border: 2px dashed #ccc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; 
+}
+
+.dropzone img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain; 
+}
